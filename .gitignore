@@ -1,0 +1,16 @@
+# WordPress core
+/wp-admin/
+/wp-includes/
+/wp-content/uploads/
+
+# Config
+wp-config.php
+
+# Cache & logs
+*.log
+/wp-content/cache/
+/cache/
+
+# OS
+.DS_Store
+Thumbs.db
